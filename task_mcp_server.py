@@ -110,11 +110,7 @@ class TaskSettings(BaseSettings):
 
 
 # Create FastMCP server
-mcp = FastMCP(
-    "Task Manager",
-    description="Manage tasks with create, read, update, and delete operations. All tasks are secured by API key authentication.",
-    dependencies=["httpx", "pydantic", "pydantic-settings"],
-)
+mcp = FastMCP("Task Manager")
 
 # Initialize settings
 try:

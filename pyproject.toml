@@ -1,5 +1,5 @@
 [project]
-name = "task-mcp"
+name = "iflow-mcp_aayush9029-task-mcp"
 version = "2.0.1"
 description = "MCP Server for Task Management API"
 authors = [
